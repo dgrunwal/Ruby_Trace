@@ -1,0 +1,51 @@
+Measure Mode: wall_time
+Thread ID: 40
+Fiber ID: 30
+Total: 1.937682
+Sort by: self_time
+
+ %self      total      self      wait     child     calls  name                           location
+ 15.45      0.421     0.299     0.000     0.122   716492   Array#<=>                      
+  8.88      0.397     0.172     0.000     0.225       20   Array#initialize               
+  8.55      0.225     0.166     0.000     0.059   600000   Kernel#rand                    
+  8.08      0.216     0.157     0.000     0.059       10   Array#sum                      
+  7.10      0.389     0.138     0.000     0.252       20   Array#each                     
+  6.94      0.607     0.135     0.000     0.473       10   Enumerable#sort_by             
+  6.27      0.122     0.122     0.000     0.000  1043084   Integer#<=>                    
+  3.81      0.074     0.074     0.000     0.000   100000   Float#floor                    
+  3.51      0.068     0.068     0.000     0.000   100000   Integer#*                      
+  3.42      1.938     0.066     0.000     1.871       21  *Integer#times                  <internal:numeric>:231
+  3.06      0.059     0.059     0.000     0.000   500000   Integer#-                      
+  3.04      0.059     0.059     0.000     0.000   500000   Integer#**                     
+  2.80      0.054     0.054     0.000     0.000    50000   String#gsub                    
+  2.73      0.169     0.053     0.000     0.117       10   Range#each                     
+  2.43      0.047     0.047     0.000     0.000   100010   Integer#/                      
+  2.03      0.039     0.039     0.000     0.000   100000   Float#**                       
+  1.85      0.036     0.036     0.000     0.000   200000   Hash#[]                        
+  1.56      0.030     0.030     0.000     0.000   100000   Float#*                        
+  1.53      0.030     0.030     0.000     0.000    50000   String#upcase                  
+  1.51      0.029     0.029     0.000     0.000       10   Hash#each                      
+  1.36      0.026     0.026     0.000     0.000   100000   Float#/                        
+  1.31      0.025     0.025     0.000     0.000   100000   Hash#[]=                       
+  0.92      0.018     0.018     0.000     0.000    50000   String#reverse                 
+  0.61      0.012     0.012     0.000     0.000   100000   Integer#+                      
+  0.53      0.010     0.010     0.000     0.000    50000   Integer#-@                     <internal:numeric>:80
+
+* recursively called methods
+
+Columns are:
+
+  %self     - The percentage of time spent by this method relative to the total time in the entire program.
+  total     - The total time spent by this method and its children.
+  self      - The time spent by this method.
+  wait      - The time this method spent waiting for other threads.
+  child     - The time spent by this method's children.
+  calls     - The number of times this method was called.
+  name      - The name of the method.
+  location  - The location of the method.
+
+The interpretation of method names is:
+
+  * MyObject#test - An instance method "test" of the class "MyObject"
+  * <Object:MyObject>#test - The <> characters indicate a method on a singleton class.
+
